@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CatTown - Контакты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <header class="header">
+        <section class="container header_">
+            <p class="logo">CatTown</p>
+            <nav class="nav">
+                <a href="index.html" class="nav_link">Главная</a>
+                <a href="#" class="nav_link">Каталог котов</a>
+                <a href="index2.html" class="nav_link">Меню</a>
+            </nav>
+        </section>
+    </header>
+
+    <section class="contact-hero">
+        <section class="container">
+            <h1 class="contact-hero__title">Контакты</h1>
+        </section>
+    </section>
+
+    <main class="contact-main">
+        <section class="container">
+            
+            <section class="map-section">
+                <!-- Контейнер для карты -->
+                <div id="map" class="map-container"></div>
+
+                <section class="contact-info">
+                    <article class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span>г. Санкт-Петербург, ул. Пушкина, 15</span>
+                    </article>
+                    <article class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <span>+7 800 555 35 35</span>
+                    </article>
+                    <article class="contact-item">
+                        <span class="contact-icon">🕒</span>
+                        <span>Ежедневно 10:00 - 22:00</span>
+                    </article>
+                    <article class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <span>cattown@mail.ru</span>
+                    </article>
+                </section>
+            </section>
+
+            <section class="form-section">
+                <h2 class="form-title">Анкета</h2>
+                <form class="contact-form">
+                    <input type="text" class="custom-input" placeholder="Имя" required>
+                    <input type="tel" class="custom-input" placeholder="Телефон" required>
+                    <input type="email" class="custom-input" placeholder="Почта" required>
+                    <button type="button" class="btn custom-btn" onclick="submitForm()">Отправить</button>
+                </form>
+            </section>
+
+        </section>
+    </main>
+
+    <section class="booking">
+        <section class="container">
+            <article class="booking__content">
+                <h3>Спасибо за Ваше внимание!</h3>
+                <p>Будем рады видеть Вас у нас в компании милых маленьких друзей.</p>
+            </article>
+        </section>
+    </section>
+
+    <footer class="footer">
+        <section class="container footer__inner">
+            <p class="logo">CatTown</p>
+            <address class="footer__info">
+                <p>г. Санкт-Петербург, ул. Пушкина, д. 10</p>
+                <p>+7 (999) 123-45-67</p>
+                <p>Ежедневно с 10:00 до 22:00</p>
+            </address>
+        </section>
+    </footer>
+
+    <dialog id="successDialog" class="custom-dialog">
+        <header class="dialog-header">
+            <h5>Успешно отправлено!</h5>
+        </header>
+        <section class="dialog-body">
+            <p>Спасибо! Ваша анкета отправлена. Мы свяжемся с вами в ближайшее время.</p>
+        </section>
+        <footer class="dialog-footer">
+            <button type="button" class="btn custom-btn" onclick="closeDialog()">Отлично :)</button>
+        </footer>
+    </dialog>
+
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=2553c3d3-9f59-49a1-a08f-5602bc405a2b&lang=ru_RU" type="text/javascript"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
