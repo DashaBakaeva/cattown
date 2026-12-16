@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+figure {
+    margin: 0;
+}
+
+body {
+    font-family: 'El Messiri', sans-serif;
+    color: #4a3b32;
+    background-color: #f8f4ec;
+    line-height: 1.6;
+}
+
+h2, h3, h4 {
+    font-family: 'El Messiri', sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1600px;
+    margin-inline: auto;
+    padding-inline: 24px; 
+}
+
+.header_ {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Eagle Lake', cursive;
+    font-size: 26px;
+    font-weight: normal;
+    color: #5a4b41;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: stretch; 
+}
+
+.nav_link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #7a6b61;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s;
+    padding: 12px 20px;
+}
+
+.nav_link:hover {
+    color: #f8f4ec;
+    background-color: #3E1535;
+}
+
+.menu-hero {
+    background-image: url('img/00cattown2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-block: 100px 150px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+.menu-hero__content {
+    max-width: 500px;
+}
+
+.menu-hero__content h2 {
+    font-family: 'El Messiri', cursive;
+    font-size: clamp(32px, 5vw, 48px);
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 400;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); 
+}
+
+.menu-hero__content p {
+    font-family: 'El Messiri', sans-serif;
+    font-size: 18px;
+    color: #ffffff;
+    line-height: 1.5;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+.menu-section {
+    padding-block: 40px;
+}
+
+.section-title {
+    font-size: 28px;
+    color: #3E1535;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(calc(50% - 12px), 1fr));
+    gap: 24px; 
+}
+
+.menu-card {
+    display: flex;
+    flex-wrap: wrap; 
+    background-color: #eedcb8; 
+    border-radius: 16px; 
+    overflow: hidden;
+    height: 100%; 
+}
+
+.menu-card__image {
+    flex: 0 0 160px; 
+    overflow: hidden;
+}
+
+.menu-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover .menu-card__image img {
+    transform: scale(1.1); 
+}
+
+.menu-card__content {
+    flex: 1 1 200px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    gap: 10px;
+}
+
+.menu-card__header h4 {
+    font-size: 20px;
+    color: #3E1535; 
+    font-weight: 600;
+}
+
+.menu-card__price {
+    font-size: 16px;
+    font-weight: 500;
+    color: #3E1535;
+    white-space: nowrap; 
+}
+
+.menu-card__desc {
+    font-size: 14px;
+    color: #4a3b32;
+    line-height: 1.4;
+}
+
+.footer {
+    background-color: #3E1535;
+    color: #fff;
+    padding-block: 30px;
+    margin-top: 40px;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer .logo {
+    color: #fff;
+}
+
+.footer__info {
+    text-align: right;
+    font-size: 16px;
+    color: #c9b9b0;
+    font-style: normal;
+}
+
+.footer__info p {
+    margin-bottom: 2px;
+}

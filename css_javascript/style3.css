@@ -1,0 +1,372 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'El Messiri', sans-serif;
+    color: #4a3b32;
+    background-color: #f8f4ec;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'El Messiri', sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1600px;
+    margin-inline: auto;
+    padding-inline: 24px; 
+}
+
+.header {
+    border-bottom: 1px solid #e0d8cc;
+}
+
+.header_ {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: stretch !important;
+    flex-wrap: wrap !important; 
+    gap: 20px !important;
+}
+
+.logo {
+    font-family: 'Eagle Lake', cursive !important;
+    font-size: 26px !important;
+    font-weight: normal !important;
+    color: #5a4b41 !important;
+    display: flex !important;
+    align-items: center !important;
+    margin: 0 !important;
+    padding: 0 15px !important;
+}
+
+.nav {
+    display: flex !important;
+    flex-wrap: wrap !important; 
+    align-items: stretch !important; 
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.nav_link {
+    display: flex !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    color: #7a6b61 !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    transition: background-color 0.3s, color 0.3s !important;
+    padding: 0px 30px !important; 
+    margin: 0 !important;
+    border-radius: 0 !important;
+    background-color: transparent !important;
+}
+
+.nav_link:hover {
+    color: #f8f4ec !important;
+    background-color: #3E1535 !important;
+}
+
+.contact-hero {
+    position: relative; 
+    overflow: hidden; 
+    padding-block: 60px 80px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    text-align: center;
+}
+
+.contact-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('img/00cattown2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform 0.5s ease;
+    z-index: -1; 
+}
+
+.contact-hero:hover::before {
+    transform: scale(1.05); 
+}
+
+.contact-hero__title {
+    position: relative; 
+    z-index: 1;
+    font-family: 'El Messiri', cursive !important;
+    font-size: clamp(36px, 6vw, 56px);
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.contact-main {
+    padding-block: 60px;
+}
+
+.map-section {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.map-container {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    border-radius: 40px;
+    overflow: hidden;
+    border: 4px solid #eedcb8;
+    background-color: #e0e0e0;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 60px;
+    padding-inline: 0;
+    max-width: 800px;
+    margin-inline: auto;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+}
+
+.contact-icon {
+    font-size: 24px;
+    color: #3E1535;
+    flex-shrink: 0;
+}
+
+.form-section {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.form-title {
+    font-size: 28px;
+    color: #3E1535;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.custom-input {
+    background-color: #eedcb8 !important;
+    border: none !important;
+    border-radius: 30px !important;
+    padding: 15px 25px !important;
+    font-size: 16px !important;
+    color: #4a3b32 !important;
+    transition: background-color 0.3s, box-shadow 0.3s !important;
+    width: 100%;
+}
+
+.custom-input::placeholder {
+    color: #a08e7a !important;
+}
+
+.custom-input:focus {
+    background-color: #f5e6ce !important;
+    box-shadow: 0 0 0 3px rgba(62, 21, 53, 0.2) !important;
+    outline: none !important;
+}
+
+.custom-btn {
+    background-color: #3E1535 !important;
+    color: #fff !important;
+    padding: 12px 40px !important;
+    border-radius: 30px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    transition: background-color 0.3s !important;
+    cursor: pointer;
+    margin: 20px auto 0 !important;
+    display: block !important;
+}
+
+.custom-btn:hover {
+    background-color: #7D4471 !important;
+}
+
+.booking {
+    position: relative;
+    overflow: hidden;
+    margin-block: 60px 20px;
+    border-radius: 30px;
+    padding-block: 60px;
+    margin-inline: 24px; 
+    color: #fff;
+}
+
+.booking::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('img/футер2(1).png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform 0.5s ease;
+    z-index: -1;
+}
+
+.booking:hover::before {
+    transform: scale(1.05);
+}
+
+.booking__content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    text-align: left;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.booking__content h3 {
+    font-size: clamp(28px, 4vw, 36px);
+    margin-bottom: 15px;
+}
+
+.booking__content p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.btn--white {
+    background-color: #fff !important;
+    color: #3E1535 !important;
+    font-weight: 600 !important;
+    transition: background-color 0.3s, color 0.3s !important;
+    border: none !important;
+    padding: 12px 30px !important;
+    border-radius: 20px !important;
+    font-size: 16px !important;
+    cursor: pointer;
+}
+
+.btn--white:hover {
+    background-color: #3E1535 !important;
+    color: #fff !important;
+}
+
+.footer {
+    background-color: #3E1535;
+    color: #fff;
+    padding-block: 30px;
+    margin-top: 40px;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer .logo {
+    color: #fff !important;
+    padding: 0 !important;
+}
+
+.footer__info {
+    text-align: right;
+    font-size: 16px;
+    color: #c9b9b0;
+    font-style: normal;
+}
+
+.footer__info p {
+    margin-bottom: 2px;
+}
+
+.custom-dialog {
+    border: none;
+    border-radius: 20px;
+    background-color: #f8f4ec;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    padding: 0;
+    max-width: 500px;
+    width: 90%;
+    margin: auto;
+}
+
+/* Затемнение фона */
+.custom-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(2px);
+}
+
+.dialog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #e0d8cc;
+}
+
+.dialog-header h5 {
+    font-family: 'El Messiri', sans-serif;
+    color: #3E1535;
+    font-weight: 600;
+    margin: 0;
+    font-size: 20px;
+}
+
+.dialog-close {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #a08e7a;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.dialog-close:hover {
+    color: #3E1535;
+}
+
+.dialog-body {
+    padding: 25px;
+    font-size: 16px;
+    color: #4a3b32;
+}
+
+.dialog-footer {
+    padding: 15px 25px;
+    border-top: 1px solid #e0d8cc;
+    display: flex;
+    justify-content: center;
+}
+
+.dialog-footer .custom-btn {
+    margin: 0 !important;
+}
