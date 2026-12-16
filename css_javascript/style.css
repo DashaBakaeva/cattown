@@ -75,7 +75,7 @@ h2, h3, h4 {
 }
 
 .hero {
-    background-image: url('img/00cattown2.png');
+    background-image: url('../img/00cattown2.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -282,7 +282,7 @@ h2, h3, h4 {
 
 .booking {
     margin-block: 60px 20px;
-    background-image: url('img/футер2(1).png');
+    background-image: url('../img/футер2(1).png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
